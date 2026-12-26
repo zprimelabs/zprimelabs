@@ -1,0 +1,23 @@
+.DS_Store
+
+# AI / Tokless local state
+.codegraph/
+.codegraph.lock
+codegraph.json
+.projectmem/
+.projectmem.lock
+.pjm/
+RTK.md
+.rtk/
+rtk.toml
+.rtk.toml
+.headroom/
+headroom.log
+headroom.pid
+*.sock
+.context-mode/
+context.db*
+CLAUDE.local.md
+*.local.md
+.agents/scratch/
+.gemini/scratch/
