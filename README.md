@@ -2,10 +2,10 @@
 
 Building local-first, privacy-focused mobile apps and utilities for iOS, Android, and Web.
 
-- **Website:** [apps.shahadat.us](https://apps.shahadat.us)
+- **Website:** [zprimelabs.com](https://zprimelabs.com)
 - **App Store:** [Apple Developer Page](https://apps.apple.com/us/developer/zobair-s/id1882048088)
 - **Google Play:** [Google Play Developer Page](https://play.google.com/store/apps/developer?id=ZPrime)
-- **Support:** [apps.shahadat.us/support](https://apps.shahadat.us/support) · `help@apps.shahadat.us`
+- **Support:** [zprimelabs.com/support](https://zprimelabs.com/support) · `support@zprimelabs.com`
 
 ## Featured Apps
 
